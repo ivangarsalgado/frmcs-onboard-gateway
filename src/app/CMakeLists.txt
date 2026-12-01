@@ -4,7 +4,7 @@ configure_file(
     @ONLY
 )
 
-add_executable(app.frmcs main.cpp)
+add_executable(app.frmcs src/main.cpp)
 
 target_include_directories(app.frmcs PRIVATE "${CMAKE_CURRENT_BINARY_DIR}")
 

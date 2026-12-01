@@ -27,4 +27,4 @@ find_package(spdlog CONFIG REQUIRED)
 
 add_subdirectory(core)
 add_subdirectory(app)
-add_subdirectory(heartbeat)
+add_subdirectory(plugins)
